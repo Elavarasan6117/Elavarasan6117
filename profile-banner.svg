@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#061b1a"/><stop offset=".55" stop-color="#062b27"/><stop offset="1" stop-color="#071713"/></linearGradient>
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#35e0bd"/><stop offset="1" stop-color="#75f4d0"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+<g fill="none" stroke="url(#line)" stroke-width="2" opacity=".65">
+ <path d="M0 65h120l25 25h115M0 85h95l25 25h110M1200 55h-130l-30 30H900M1200 80h-105l-25 25H960"/>
+ <path d="M0 235h145l25-25h95M0 255h110l25-25h120M1200 230h-140l-25 25H920M1200 255h-105l-25-25H950"/>
+ <path d="M60 0v35l25 25h85M1140 0v38l-25 25h-85M55 300v-35l25-25h75M1145 300v-35l-25-25h-75"/>
+</g>
+<g stroke="#39cdb0" stroke-width="1" opacity=".18">
+ <path d="M320 0v300M880 0v300M0 150h1200"/>
+ <path d="M350 40h500M350 260h500"/>
+</g>
+<g fill="#65e8cb" opacity=".7">
+ <circle cx="190" cy="150" r="3"/><circle cx="1010" cy="150" r="3"/><circle cx="300" cy="75" r="2"/><circle cx="900" cy="225" r="2"/>
+</g>
+<text x="600" y="118" text-anchor="middle" fill="#d9fff5" font-family="Arial,sans-serif" font-size="23" letter-spacing="8">HELLO, I'M</text>
+<text x="600" y="177" text-anchor="middle" fill="#f1fffb" font-family="Arial,sans-serif" font-size="54" font-weight="700" letter-spacing="1">ELAVARASAN T.</text>
+<text x="600" y="218" text-anchor="middle" fill="#69e6c9" font-family="monospace" font-size="15" letter-spacing="2">FULL-STACK DEVELOPER  /  WORDPRESS  /  FRONTEND  /  SEO</text>
+<path d="M440 238h320" stroke="#36d7b5" stroke-width="2" opacity=".8"/>
+</svg>

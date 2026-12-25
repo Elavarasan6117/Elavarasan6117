@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://www.linkedin.com/in/elavarasan-t-79b78a28a/overlay/background-" alt="Elavarasan T — WordPress & Frontend Developer" width="100%">
+<img src="https://www.linkedin.com/in/elavarasan-t-79b78a28a/overlay/background-photo/" alt="Elavarasan T — WordPress & Frontend Developer" width="100%">
 
 # Hey there! I'm Elavarasan T. 👋
 

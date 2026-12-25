@@ -88,6 +88,4 @@ I'm open to discussing web development opportunities, collaborations and interes
 
 **Thanks for visiting my profile!** ⭐
 
-<img src="https://komarev.com/ghpvc/?username=Elavarasan6117&style=flat-square&color=0f766e" alt="Profile views">
-
 </div>
